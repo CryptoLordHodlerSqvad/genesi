@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#050f1a">
+<title>Genesi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="top">
+    <div class="row">
+      <div id="eraBox">
+        <div id="eraName">Brodo primordiale</div>
+        <div id="eraDate">4,40 miliardi di anni fa</div>
+      </div>
+      <button id="btnCodex" class="icon-btn" aria-label="Enciclopedia">📖</button>
+    </div>
+    <div class="row res">
+      <div><span id="cAmt">0</span> <small>punti evoluzione</small></div>
+      <div id="ppsBox"><span id="pps">0</span>/s <span id="frenzy" class="hidden">🔥×7</span></div>
+    </div>
+  </header>
+
+  <section id="stage">
+    <canvas id="cv"></canvas>
+    <div id="flash"></div>
+    <div id="stageTop">
+      <div id="viewBar" class="stageBar"><span id="viewTxt"></span><button id="viewBack">Torna al presente</button></div>
+      <div id="eraBanner" class="stageBar hidden"><span id="eraBannerTxt"></span><button id="eraRead">Leggi</button><button id="eraBannerX" class="x" aria-label="Chiudi">✕</button></div>
+      <div class="statRow"><div id="simStats"></div><button id="studyBtn">🔍 Studia</button></div>
+      <div id="disc" class="hidden">
+        <div class="discHead"><span>🔬 Nuova scoperta · <i id="discEra"></i></span><button id="discX" class="x" aria-label="Chiudi">✕</button></div>
+        <div class="shTitle"><span id="discIc" class="ic"></span><h3 id="discName"></h3></div>
+        <div id="discBody"><div id="discPic"></div><p id="discInfo"></p><div class="fact"><b>📖 Lo sapevi?</b><br><span id="discFact"></span></div></div>
+        <button id="discMore" class="btn acc">Approfondisci</button>
+      </div>
+    </div>
+    <div id="tapHint">Tocca qui! Tieni premuto per studiare</div>
+    <button id="homeBtn" class="hidden" aria-label="Torna al centro">◎ Centro</button>
+    <div id="insp" class="hidden">
+      <div id="inspHead" class="grab"><span id="inspName"></span><button id="inspX" class="x" aria-label="Chiudi">✕</button></div>
+      <div id="inspBody"><div id="inspDesc"></div><div id="inspProps"></div><div id="inspGone" class="hidden"></div></div>
+    </div>
+    <div id="toast" class="hidden"></div>
+  </section>
+
+  <section id="advance">
+    <button id="panelBtn" class="grab" aria-label="Riduci o espandi il pannello"></button>
+    <div id="advBar"><div id="advFill"></div><span id="advText"></span></div>
+    <button id="btnAdv" disabled>EVOLVI ▶</button>
+  </section>
+
+  <nav id="tabs">
+    <button data-tab="gens" class="on"><span>🧬</span>Evoluzione</button>
+    <button data-tab="ups"><span>✨</span>Adattamenti<i id="upBadge" class="badge hidden"></i></button>
+    <button data-tab="time"><span>🕰️</span>Cronologia</button>
+    <button data-tab="more"><span>⚙️</span>Altro</button>
+  </nav>
+
+  <main id="panel">
+    <div id="tab-gens" class="tab on">
+      <div class="buyRow">Acquista: <button data-buy="1" class="on">×1</button><button data-buy="10">×10</button><button data-buy="next">Traguardo</button><button data-buy="max">Max</button><button id="buyInfo" class="infoBtn" aria-label="Come funziona Acquista">i</button></div>
+      <div id="genList"></div>
+    </div>
+    <div id="tab-ups" class="tab"><div id="upList"></div></div>
+    <div id="tab-time" class="tab"><button id="discBtn" class="box">🔬 Scoperte <b id="discN"></b><span class="sub">Elenco ›</span></button><div id="timeline"></div></div>
+    <div id="tab-more" class="tab"><div id="moreBox"></div></div>
+  </main>
+
+  <div id="sheet" class="hidden">
+    <div id="sheetHead" class="grab"><button id="sheetX" class="x" aria-label="Chiudi">✕</button></div>
+    <div id="sheetBody"></div>
+  </div>
+</div>
+
+<div id="pressRing" class="hidden"></div>
+<div id="modal" class="hidden"><div id="modalCard"></div></div>
+
+<script src="js/format.js"></script>
+<script src="js/data.js"></script>
+<script src="js/codex.js"></script>
+<script src="js/images.js"></script>
+<script src="js/game.js"></script>
+<script src="js/noise.js"></script>
+<script src="js/sim.js"></script>
+<script src="js/music.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>

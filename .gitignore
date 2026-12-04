@@ -1,0 +1,10 @@
+# segreti: mai in un repository pubblico
+.env
+android/genesi.keystore
+android/upload.keystore
+android/upload-key.txt
+# generati
+dist/
+build/
+webapp/public/
+node_modules/

@@ -1,0 +1,733 @@
+[
+ {
+  "path": "ERAS[0].intro",
+  "old": "La Terra ha appena 150 milioni di anni. Oceani bollenti, vulcani, fulmini e raggi UV. Nell'acqua galleggiano atomi e molecole semplici: acqua, metano, ammoniaca, idrogeno. Tocca il mare per scatenare fulmini e unire gli atomi.",
+  "new": "La Terra ha appena 150 milioni di anni. Oceani bollenti, vulcani, fulmini e raggi UV. Nell'acqua e nell'aria ci sono molecole semplici: acqua, anidride carbonica, azoto e forse un po' di metano, ammoniaca e idrogeno. Tocca il mare per scatenare fulmini e unire gli atomi.",
+  "severity": "imprecise",
+  "why": "I modelli attuali indicano per l'Adeano un'atmosfera debolmente riducente dominata da CO2 e azoto; metano e ammoniaca (come nell'esperimento di Miller) erano al piu' presenze locali o temporanee.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Miller%E2%80%93Urey_experiment",
+   "https://en.wikipedia.org/wiki/Hadean"
+  ]
+ },
+ {
+  "path": "ERAS[1].fact",
+  "old": "L'ipotesi del \"mondo a RNA\" (Gilbert, 1986) nasce dalla scoperta dei ribozimi, molecole di RNA capaci di catalizzare reazioni. Il ribosoma, la macchina che costruisce le proteine in tutte le cellule, ha ancora un cuore di RNA: è un fossile vivente di quell'epoca. Secondo modelli recenti le condizioni migliori per l'RNA si ebbero circa 4,33 miliardi di anni fa.",
+  "new": "L'idea di un \"mondo a RNA\", nata negli anni '60 e battezzata così da Gilbert nel 1986, fu rafforzata dalla scoperta dei ribozimi, molecole di RNA capaci di catalizzare reazioni. Il ribosoma, la macchina che costruisce le proteine in tutte le cellule, ha ancora un cuore di RNA: è un fossile vivente di quell'epoca. Secondo modelli recenti le condizioni migliori per l'RNA si ebbero circa 4,33 miliardi di anni fa.",
+  "severity": "imprecise",
+  "why": "Gilbert nel 1986 coniò solo il nome: l'idea di un mondo a RNA era stata proposta già negli anni '60 (Rich 1962, poi Woese, Crick e Orgel).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/RNA_world"
+  ]
+ },
+ {
+  "path": "ERAS[1].ups[0].desc",
+  "old": "Primo metabolismo autocatalitico. Era ×3",
+  "new": "Forse il primo metabolismo autocatalitico. Era ×3",
+  "severity": "overstated",
+  "why": "Che il ciclo di Krebs inverso sia stato il primo metabolismo è un'ipotesi, non un fatto accertato.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Reverse_Krebs_cycle"
+  ]
+ },
+ {
+  "path": "ERAS[2].sub",
+  "old": "Adeano-Archeano, ~4,2 miliardi di anni fa",
+  "new": "Adeano, ~4,2 miliardi di anni fa",
+  "severity": "imprecise",
+  "why": "4,2 miliardi di anni fa cade pienamente nell'Adeano: l'Archeano inizia circa 4,03 miliardi di anni fa (ICS).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hadean"
+  ]
+ },
+ {
+  "path": "ERAS[2].fact",
+  "old": "Uno studio del 2024 (Moody, Donoghue e colleghi, Università di Bristol) colloca LUCA circa 4,2 miliardi di anni fa, molto prima di quanto si pensasse. LUCA aveva già un genoma di circa 2.600 proteine, un sistema immunitario primitivo (CRISPR) e probabilmente viveva vicino a sorgenti idrotermali, ricavando energia dall'idrogeno.",
+  "new": "Uno studio del 2024 (Moody, Donoghue e colleghi, Università di Bristol) colloca LUCA circa 4,2 miliardi di anni fa, molto prima di quanto si pensasse. Secondo lo studio LUCA aveva già un genoma che codificava circa 2.600 proteine e un sistema immunitario primitivo (CRISPR), e ricavava energia dall'idrogeno, forse presso sorgenti idrotermali o vicino alla superficie dell'oceano.",
+  "severity": "imprecise",
+  "why": "Il genoma codifica proteine (non 'è di' proteine), e lo studio del 2024 non colloca LUCA presso le sorgenti idrotermali: lascia aperte sia i camini sia la superficie dell'oceano, con idrogeno anche di origine atmosferica.",
+  "sources": [
+   "https://www.quantamagazine.org/all-life-on-earth-today-descended-from-a-single-cell-meet-luca-20241120/",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38997462&resultType=core&format=json"
+  ]
+ },
+ {
+  "path": "ERAS[3].fact",
+  "old": "Le stromatoliti più antiche certe, trovate nel Pilbara in Australia, hanno circa 3,48 miliardi di anni. Le stromatoliti vive esistono ancora: a Shark Bay, in Australia, crescono di circa mezzo millimetro all'anno. I cianobatteri hanno cambiato per sempre la chimica del pianeta.",
+  "new": "Le stromatoliti più antiche certe, trovate nel Pilbara in Australia, hanno circa 3,48 miliardi di anni. Le stromatoliti vive esistono ancora: a Shark Bay, in Australia, crescono al massimo di circa mezzo millimetro all'anno. I cianobatteri hanno cambiato per sempre la chimica del pianeta.",
+  "severity": "imprecise",
+  "why": "Le misure al radiocarbonio danno a Shark Bay accrescimenti da meno di 0,1 a circa 0,5 mm/anno: mezzo millimetro è il massimo, non il valore tipico.",
+  "sources": [
+   "https://www.rswa.org.au/wp-content/uploads/2023/10/14.-ROY-SOC-97.1-COLLINS-JAHNERT-189-219-LOW.pdf"
+  ]
+ },
+ {
+  "path": "ERAS[3].gens[0][2]",
+  "old": "Amanti dell'estremo: calore, sale, acidità.",
+  "new": "Molti amano l'estremo: calore, sale, acidità.",
+  "severity": "imprecise",
+  "why": "Non tutti gli archei sono estremofili: sono abbondanti anche in oceani e suoli.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Archaea"
+  ]
+ },
+ {
+  "path": "ERAS[3].gens[1][2]",
+  "old": "Si dividono in pochi minuti.",
+  "new": "I più veloci si dividono in 10-20 minuti.",
+  "severity": "overstated",
+  "why": "Anche i batteri più rapidi impiegano circa 10 minuti (Vibrio natriegens) o 20 (E. coli) per dividersi, e la maggior parte ore: 'pochi minuti' esagera.",
+  "sources": [
+   "https://www.mpg.de/21897436/cell-division-at-record-speed"
+  ]
+ },
+ {
+  "path": "ERAS[3].gens[3][2]",
+  "old": "Fotosintesi: luce + CO₂ = zuccheri + O₂.",
+  "new": "Fotosintesi: luce + CO₂ + H₂O = zuccheri + O₂.",
+  "severity": "wrong",
+  "why": "Nella fotosintesi ossigenica manca un reagente essenziale: l'acqua, da cui proviene l'ossigeno liberato.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Photosynthesis"
+  ]
+ },
+ {
+  "path": "EVENTS[0].text",
+  "old": "I cianobatteri hanno riempito l'aria di ossigeno, un gas tossico per quasi tutti gli organismi anaerobi dell'epoca. Il metano sparisce e il pianeta si raffredda. Come sopravvivono le tue cellule?",
+  "new": "I cianobatteri hanno portato per la prima volta ossigeno libero nell'aria, un gas tossico per quasi tutti gli organismi anaerobi dell'epoca. Il metano sparisce e il pianeta si raffredda. Come sopravvivono le tue cellule?",
+  "severity": "overstated",
+  "why": "Con la Grande Ossidazione l'ossigeno sali' solo a una piccola frazione del livello attuale (sotto l'1-10%): 'riempito' esagera.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Great_Oxidation_Event"
+  ]
+ },
+ {
+  "path": "EVENTS[0].choices[2].e",
+  "old": "Purtroppo l'ossigeno distrugge il metano: è proprio questo che innesca la glaciazione Huroniana.",
+  "new": "Purtroppo l'ossigeno distrugge il metano: secondo molti studiosi è proprio questo che innescò la glaciazione Huroniana.",
+  "severity": "overstated",
+  "why": "Il legame tra scomparsa del metano e glaciazione Huroniana è un'ipotesi proposta, non un fatto accertato.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Great_Oxidation_Event",
+   "https://en.wikipedia.org/wiki/Huronian_glaciation"
+  ]
+ },
+ {
+  "path": "CODEX.gens.procarioti-1.fact",
+  "old": "Dal 1988 Richard Lenski fa evolvere 12 popolazioni di Escherichia coli: hanno superato le 75.000 generazioni, e in una è comparsa la capacità di nutrirsi di citrato.",
+  "new": "Dal 1988 l'esperimento avviato da Richard Lenski fa evolvere 12 popolazioni di Escherichia coli: hanno superato le 80.000 generazioni, e in una è comparsa la capacità di nutrirsi di citrato in presenza di ossigeno.",
+  "severity": "imprecise",
+  "why": "Dal 2022 l'esperimento è condotto da Jeffrey Barrick e ha superato le 80.000 generazioni nel 2024; la novità era usare il citrato in condizioni aerobiche.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/E._coli_long-term_evolution_experiment"
+  ]
+ },
+ {
+  "path": "CODEX.gens.procarioti-3.fact",
+  "old": "Prochlorococcus, un cianobatterio scoperto solo nel 1988 da Sallie Chisholm, è l'organismo fotosintetico più abbondante della Terra: miliardi di miliardi di cellule negli oceani.",
+  "new": "Prochlorococcus, un cianobatterio scoperto solo nel 1988 dal gruppo di Sallie Chisholm, è l'organismo fotosintetico più abbondante della Terra: circa 3 miliardi di miliardi di miliardi di cellule negli oceani.",
+  "severity": "imprecise",
+  "why": "La stima è circa 2,9 x 10^27 cellule, un miliardo di volte più di 'miliardi di miliardi' (10^18).",
+  "sources": [
+   "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=112100"
+  ]
+ },
+ {
+  "path": "ERAS[4].fact",
+  "old": "La teoria endosimbiotica, sostenuta da Lynn Margulis negli anni '60 e a lungo derisa, è oggi accettata: mitocondri e cloroplasti hanno un proprio DNA circolare, simile a quello batterico, e si dividono da soli. I primi eucarioti risalgono a circa 1,8-2 miliardi di anni fa; la riproduzione sessuale a circa 1,2 miliardi.",
+  "new": "La teoria endosimbiotica, sostenuta da Lynn Margulis negli anni '60 e a lungo derisa, è oggi accettata: mitocondri e cloroplasti hanno un proprio DNA circolare, simile a quello batterico, e si dividono da soli. I fossili di eucarioti più antichi hanno circa 1,6-1,8 miliardi di anni; la prima prova fossile di riproduzione sessuale circa 1 miliardo.",
+  "severity": "imprecise",
+  "why": "I fossili eucarioti più antichi accettati hanno circa 1,6-1,8 miliardi di anni (quelli più vecchi sono contestati) e la prima prova fossile del sesso, Bangiomorpha, è datata circa 1,05 miliardi di anni, non 1,2 (lo dice anche il CODEX).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eukaryote",
+   "https://en.wikipedia.org/wiki/Bangiomorpha"
+  ]
+ },
+ {
+  "path": "ERAS[4].ups[2].desc",
+  "old": "18 volte più energia della fermentazione. Produzione ×2",
+  "new": "Circa 15 volte più energia della fermentazione. Produzione ×2",
+  "severity": "imprecise",
+  "why": "La respirazione aerobica rende circa 30-32 ATP per glucosio contro i 2 della fermentazione, quindi circa 15 volte; 18 deriva dal vecchio valore teorico di 36 ATP.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cellular_respiration"
+  ]
+ },
+ {
+  "path": "ERAS[5].intro",
+  "old": "Dopo la Terra a palla di neve le cellule restano unite e si dividono i compiti. Nel mare compaiono le strane creature di Ediacara: dischi, fronde e trapunte morbide, senza bocca né occhi.",
+  "new": "Dopo la Terra a palla di neve si diffondono organismi pluricellulari sempre più complessi, con cellule che si dividono i compiti. Nel mare compaiono le strane creature di Ediacara: dischi, fronde e trapunte morbide, senza bocca né occhi.",
+  "severity": "imprecise",
+  "why": "La pluricellularità è nata molte volte e molto prima della Terra a palla di neve (fossili pluricellulari di circa 1,56 miliardi di anni, Bangiomorpha circa 1,05): dopo la glaciazione si diffondono i pluricellulari complessi, non nascono.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Multicellular_organism",
+   "https://en.wikipedia.org/wiki/Bangiomorpha"
+  ]
+ },
+ {
+  "path": "ERAS[5].fact",
+  "old": "Il biota di Ediacara (circa 575-539 milioni di anni fa) comprende organismi come Dickinsonia, che poteva superare il metro: tracce di colesterolo nei fossili dimostrano che era un animale. Molte di queste forme non hanno discendenti noti, come esperimenti evolutivi abbandonati.",
+  "new": "Il biota di Ediacara (circa 575-539 milioni di anni fa) comprende organismi come Dickinsonia, che poteva superare il metro: tracce di colesterolo nei fossili indicano che era probabilmente un animale. Molte di queste forme non hanno discendenti noti, come esperimenti evolutivi abbandonati.",
+  "severity": "overstated",
+  "why": "Le molecole di colesterolo trovate nel 2018 sono una forte indicazione, non una dimostrazione: sono compatibili anche con altri gruppi e la natura animale di Dickinsonia resta un'interpretazione.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ediacaran_biota",
+   "https://en.wikipedia.org/wiki/Dickinsonia"
+  ]
+ },
+ {
+  "path": "ERAS[5].gens[2][2]",
+  "old": "I primi animali filtratori.",
+  "new": "Tra i più antichi animali, filtratori.",
+  "severity": "overstated",
+  "why": "Che le spugne siano il primo gruppo animale è incerto (le prove sono considerate non conclusive, alcuni studi indicano gli ctenofori): meglio dire tra i più antichi.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sponge"
+  ]
+ },
+ {
+  "path": "EVENTS[1].text",
+  "old": "I ghiacci arrivano quasi all'equatore e gli oceani si coprono di uno strato gelato. Come resiste la vita?",
+  "new": "I ghiacci arrivano forse fino all'equatore e gran parte degli oceani si copre di uno strato gelato. Come resiste la vita?",
+  "severity": "overstated",
+  "why": "Quanto fosse esteso il ghiaccio è dibattuto (palla di neve totale contro 'slushball' con mari tropicali aperti), quindi la copertura completa degli oceani va presentata come ipotesi.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Snowball_Earth"
+  ]
+ },
+ {
+  "path": "EVENTS[1].choices[1].e",
+  "old": "I microbi non generano calore proprio: la taglia non aiuta. Servono rifugi ambientali.",
+  "new": "I microbi producono troppo poco calore per scaldarsi: la taglia non aiuta. Servono rifugi ambientali.",
+  "severity": "imprecise",
+  "why": "I microbi producono calore metabolico (in colonie dense può alzare la temperatura locale), ma una singola cellula lo disperde subito e resta alla temperatura dell'ambiente.",
+  "sources": [
+   "https://arxiv.org/abs/2005.04796"
+  ]
+ },
+ {
+  "path": "ERAS[6].sub",
+  "old": "Periodo Cambriano",
+  "new": "Cambriano-Ordoviciano",
+  "severity": "wrong",
+  "why": "L'era va da 539 a 444 milioni di anni fa, cioè Cambriano (538,8-486,85) più Ordoviciano (fino a 443,1): il sottotitolo 'Periodo Cambriano' copre solo metà dell'era, che contiene anche l'estinzione dell'Ordoviciano.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ordovician"
+  ]
+ },
+ {
+  "path": "ERAS[7].sub",
+  "old": "Ordoviciano-Devoniano",
+  "new": "Siluriano-Devoniano",
+  "severity": "wrong",
+  "why": "L'era inizia a 444 milioni di anni fa, alla fine dell'Ordoviciano (443,1 per l'ICS): copre Siluriano e Devoniano, non l'Ordoviciano (in alternativa vanno cambiate le date delle ere 6 e 7).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ordovician"
+  ]
+ },
+ {
+  "path": "ERAS[6].fact",
+  "old": "I fossili delle argilliti di Burgess (Canada) e di Chengjiang (Cina) conservano anche le parti molli. Anomalocaris, lungo fino a un metro, era il superpredatore. Una teoria lega l'esplosione all'invenzione dell'occhio: vedere ed essere visti cambiò tutte le regole.",
+  "new": "I fossili delle argilliti di Burgess (Canada) e di Chengjiang (Cina) conservano anche le parti molli. Anomalocaris, lungo circa 40 centimetri, era uno dei superpredatori. Una teoria lega l'esplosione all'invenzione dell'occhio: vedere ed essere visti cambiò tutte le regole.",
+  "severity": "wrong",
+  "why": "Le stime attuali danno ad Anomalocaris canadensis circa 34-38 cm di corpo; la vecchia stima di un metro è considerata improbabile.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anomalocaris"
+  ]
+ },
+ {
+  "path": "ERAS[6].gens[0][2]",
+  "old": "Rimescolano i fondali: nasce la bioturbazione.",
+  "new": "Rimescolano i fondali: la bioturbazione si diffonde.",
+  "severity": "imprecise",
+  "why": "Tane e tracce semplici esistono già nell'Ediacarano; nel Cambriano la bioturbazione si intensifica (rivoluzione del substrato), non nasce.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cambrian_explosion",
+   "https://en.wikipedia.org/wiki/Ediacaran_biota"
+  ]
+ },
+ {
+  "path": "ERAS[6].gens[4][2]",
+  "old": "Il primo superpredatore.",
+  "new": "Uno dei primi superpredatori.",
+  "severity": "overstated",
+  "why": "Anomalocaris è considerato uno dei primi superpredatori conosciuti, non con certezza il primo.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anomalocaris"
+  ]
+ },
+ {
+  "path": "ERAS[6].ups[2].desc",
+  "old": "Pikaia, antenato dei vertebrati. Produzione ×2",
+  "new": "Pikaia, antico parente dei vertebrati. Produzione ×2",
+  "severity": "wrong",
+  "why": "Pikaia è un cordato basale, non un antenato dei vertebrati; animali più vicini ai vertebrati (Haikouichthys, Myllokunmingia, Metaspriggina) erano coevi o più antichi.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pikaia"
+  ]
+ },
+ {
+  "path": "ERAS[7].fact",
+  "old": "Tiktaalik (circa 375 milioni di anni fa), scoperto nel 2004 nell'Artico canadese, è un \"pesce con il collo\": aveva branchie e polmoni, e pinne con le ossa di un braccio. Dunkleosteus, un placoderma corazzato lungo fino a 9 metri, aveva un morso tra i più potenti mai esistiti.",
+  "new": "Tiktaalik (circa 375 milioni di anni fa), scoperto nel 2004 nell'Artico canadese, è un \"pesce con il collo\": aveva branchie e probabilmente polmoni, e pinne con le ossa di un braccio. Dunkleosteus, un placoderma corazzato lungo circa 4 metri, aveva forse il morso più potente tra i pesci.",
+  "severity": "wrong",
+  "why": "Lo studio più completo (Engelman 2023) stima Dunkleosteus in circa 3,4-4,1 m (i 9 m erano stime vecchie e speculative); il record di morso vale tra i pesci ed è oggi messo in dubbio; i polmoni di Tiktaalik sono dedotti, non osservati.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dunkleosteus",
+   "https://en.wikipedia.org/wiki/Tiktaalik"
+  ]
+ },
+ {
+  "path": "EVENTS[3].text",
+  "old": "Le nuove foreste rilasciano nutrienti nei mari: le alghe esplodono e consumano l'ossigeno. Le barriere coralline collassano. Cosa salva i tuoi vertebrati?",
+  "new": "Secondo un'ipotesi, le nuove foreste rilasciano nutrienti nei mari: le alghe esplodono e consumano l'ossigeno. Le barriere coralline collassano. Cosa salva i tuoi vertebrati?",
+  "severity": "overstated",
+  "why": "Il legame tra piante terrestri, fioriture algali e anossia è un'ipotesi ('congetturale') con studi a favore e contrari, non una causa accertata.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Late_Devonian_extinction"
+  ]
+ },
+ {
+  "path": "EVENTS[3].choices[1].e",
+  "old": "I placodermi corazzati si estinsero proprio in questa crisi: la corazza non aiuta a respirare.",
+  "new": "I placodermi corazzati furono duramente colpiti da questa crisi e si estinsero alla fine del Devoniano: la corazza non aiuta a respirare.",
+  "severity": "wrong",
+  "why": "I placodermi furono colpiti dall'evento Kellwasser (~372 Ma) ma si estinsero solo con l'evento di Hangenberg, alla fine del Devoniano (~359 Ma).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Late_Devonian_extinction",
+   "https://en.wikipedia.org/wiki/Placodermi"
+  ]
+ },
+ {
+  "path": "CODEX.gens.eucarioti-0.info",
+  "old": "I mitocondri erano batteri liberi, inglobati da una cellula ospite circa 2 miliardi di anni fa. Con la respirazione aerobica forniscono energia sufficiente per cellule e genomi molto più grandi.",
+  "new": "I mitocondri erano batteri liberi, inglobati da una cellula ospite oltre 1,6 miliardi di anni fa, forse circa 2. Con la respirazione aerobica forniscono energia sufficiente per cellule e genomi molto più grandi.",
+  "severity": "overstated",
+  "why": "La data dell'endosimbiosi è incerta: le prove fossili la pongono prima di 1,6 miliardi di anni fa, le stime vanno da circa 1,8 a oltre 2 miliardi.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Symbiogenesis"
+  ]
+ },
+ {
+  "path": "CODEX.gens.eucarioti-0.fact",
+  "old": "Il DNA mitocondriale si eredita quasi solo dalla madre: confrontandolo, nel 1987 Rebecca Cann e Allan Wilson risalirono a una \"Eva mitocondriale\" vissuta in Africa circa 200.000 anni fa.",
+  "new": "Il DNA mitocondriale si eredita quasi solo dalla madre: confrontandolo, nel 1987 Cann, Stoneking e Wilson risalirono a una \"Eva mitocondriale\" vissuta in Africa tra 140.000 e 200.000 anni fa.",
+  "severity": "imprecise",
+  "why": "Lo studio del 1987 (Cann, Stoneking, Wilson) diede una stima di 140.000-200.000 anni, e le stime attuali sono intorno a 150.000: 200.000 è solo il limite superiore.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mitochondrial_Eve"
+  ]
+ },
+ {
+  "path": "CODEX.gens.cambriano-0.info",
+  "old": "Scavando in cerca di cibo, i vermi portarono ossigeno nei sedimenti e distrussero i tappeti microbici. Cambiarono l'ambiente per tutti: sono i primi ingegneri dell'ecosistema.",
+  "new": "Scavando in cerca di cibo, i vermi portarono ossigeno nei sedimenti e distrussero i tappeti microbici. Cambiarono l'ambiente per tutti: sono tra i primi animali ingegneri dell'ecosistema.",
+  "severity": "overstated",
+  "why": "Microrganismi come i costruttori di stromatoliti modificavano l'ambiente da miliardi di anni e scavatori semplici esistevano già nell'Ediacarano: 'i primi' in assoluto è eccessivo.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cambrian_explosion"
+  ]
+ },
+ {
+  "path": "CODEX.gens.cambriano-3.info",
+  "old": "Artropodi marini con il corpo diviso in tre lobi e un esoscheletro rigido, rinnovato a ogni muta durante la crescita. Vissero quasi 300 milioni di anni, dal Cambriano fino all'estinzione di fine Permiano.",
+  "new": "Artropodi marini con il corpo diviso in tre lobi e un esoscheletro rigido, rinnovato a ogni muta durante la crescita. Vissero circa 270 milioni di anni, dal Cambriano fino all'estinzione di fine Permiano.",
+  "severity": "imprecise",
+  "why": "I trilobiti compaiono circa 521 milioni di anni fa e scompaiono a 251,9: circa 270 milioni di anni, non quasi 300.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trilobite"
+  ]
+ },
+ {
+  "path": "CODEX.gens.pesci-0.fact",
+  "old": "Degli agnati sopravvivono solo lamprede e missine. Una missina disturbata produce in pochi secondi abbastanza muco da riempire un secchio e soffocare le branchie di chi la attacca.",
+  "new": "Degli agnati sopravvivono solo lamprede e missine. Una missina disturbata produce in pochi minuti abbastanza muco da riempire un secchio, e in meno di un secondo può soffocare le branchie di chi la attacca.",
+  "severity": "imprecise",
+  "why": "Il secchio (circa 8 litri) si riempie di muco in minuti, non in secondi; in frazioni di secondo il muco si espande e intasa le branchie del predatore.",
+  "sources": [
+   "https://australian.museum/learn/news/blog/whos-the-slimiest-fish-of-all/",
+   "https://www.nationalgeographic.com/science/article/hagfish-filmed-choking-sharks-with-slime-and-actively-hunting-fish"
+  ]
+ },
+ {
+  "path": "CODEX.gens.pesci-2.info",
+  "old": "Pesci con testa e torace coperti da piastre ossee articolate. Dominarono i mari del Devoniano e scomparvero alla sua fine, senza lasciare discendenti diretti.",
+  "new": "Pesci con testa e torace coperti da piastre ossee articolate. Dominarono i mari del Devoniano e scomparvero alla sua fine. Per molti studiosi però non sono un gruppo naturale: da pesci simili a loro discendono tutti i vertebrati con mascelle.",
+  "severity": "overstated",
+  "why": "I placodermi sono oggi ritenuti per lo più parafiletici: i vertebrati con mascelle attuali sarebbero nati tra le loro fila, quindi 'senza discendenti diretti' non è affidabile.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Placodermi"
+  ]
+ },
+ {
+  "path": "ERAS[8].intro",
+  "old": "Foreste di felci giganti coprono i continenti. Con l'ossigeno al 35% gli insetti diventano enormi: libellule con 70 cm di apertura alare. Gli anfibi lasciano l'acqua e l'uovo amniotico permette ai rettili di conquistare l'entroterra.",
+  "new": "Foreste di licopodi e felci giganti coprono i continenti. Con l'ossigeno forse al 30-35% gli insetti diventano enormi: libellule con 70 cm di apertura alare. Gli anfibi lasciano l'acqua e l'uovo amniotico permette ai rettili di conquistare l'entroterra.",
+  "severity": "overstated",
+  "why": "Le foreste del Carbonifero erano dominate da licopodi arborei oltre che da felci, e il picco di ossigeno e stimato tra circa il 30 e il 35% a seconda dei modelli, non un 35% certo.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carboniferous",
+   "https://en.wikipedia.org/wiki/Geological_history_of_oxygen",
+   "https://en.wikipedia.org/wiki/Coal_forest"
+  ]
+ },
+ {
+  "path": "ERAS[8].fact",
+  "old": "Il carbone che ha alimentato la rivoluzione industriale viene in gran parte dalle foreste del Carbonifero, sepolte prima che funghi e batteri imparassero a digerire la lignina. Meganeura, una libellula gigante, aveva un'apertura alare di circa 70 cm. Alla fine del periodo i continenti si fondono nella Pangea.",
+  "new": "Il carbone che ha alimentato la rivoluzione industriale viene in gran parte dalle foreste del Carbonifero, sepolte, secondo un'ipotesi discussa, prima che i funghi imparassero a digerire la lignina. Meganeura, una libellula gigante, aveva un'apertura alare di circa 70 cm. Alla fine del periodo i continenti si fondono nella Pangea.",
+  "severity": "overstated",
+  "why": "Il legame tra carbone e assenza di decompositori della lignina e un'ipotesi dibattuta (Nelsen et al. 2016 la contesta) e riguarda i funghi, non i batteri.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carboniferous"
+  ]
+ },
+ {
+  "path": "EVENTS[4].text",
+  "old": "Le eruzioni delle Trappole siberiane liberano enormi quantità di CO₂. Riscaldamento estremo, oceani acidi e poveri di ossigeno: muore il 96% delle specie marine. La peggiore estinzione della storia. Come sopravvivi?",
+  "new": "Le eruzioni delle Trappole siberiane liberano enormi quantità di CO₂. Riscaldamento estremo, oceani acidi e poveri di ossigeno: muore oltre l'80% delle specie marine. La peggiore estinzione della storia. Come sopravvivi?",
+  "severity": "overstated",
+  "why": "Le stime piu recenti danno circa l'81% delle specie marine estinte; il 90-96% delle stime vecchie deriva dall'aver sommato un'estinzione precedente.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event"
+  ]
+ },
+ {
+  "path": "EVENTS[4].choices[0].e",
+  "old": "Esatto: Lystrosaurus, un sinapside scavatore e onnivoro, sopravvisse e dominò il Triassico inferiore.",
+  "new": "Esatto: Lystrosaurus, un sinapside erbivoro che scavava tane, sopravvisse e dominò il Triassico inferiore.",
+  "severity": "wrong",
+  "why": "Lystrosaurus era erbivoro (becco corneo per tagliare vegetali), non onnivoro; scavava tane e domino il Triassico inferiore.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lystrosaurus"
+  ]
+ },
+ {
+  "path": "EVENTS[4].choices[1].e",
+  "old": "I grandi animali hanno bisogno di più cibo e ossigeno: furono tra i primi a sparire.",
+  "new": "I grandi animali hanno bisogno di più cibo e ossigeno: furono tra i più colpiti.",
+  "severity": "imprecise",
+  "why": "Le fonti dicono che i grandi erbivori subirono le perdite piu pesanti, non che sparirono per primi.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event"
+  ]
+ },
+ {
+  "path": "EVENTS[5].choices[0].e",
+  "old": "È un'ipotesi forte: i sacchi aerei, ereditati dagli uccelli, davano un vantaggio enorme in un'atmosfera povera di ossigeno.",
+  "new": "È un'ipotesi: i sacchi aerei, che poi gli uccelli hanno ereditato, forse davano un vantaggio in un'atmosfera povera di ossigeno.",
+  "severity": "imprecise",
+  "why": "'ereditati dagli uccelli' si legge come se i dinosauri li avessero presi dagli uccelli, mentre e il contrario; e l'idea dell'ossigeno basso (Ward) e un'ipotesi discussa, non 'forte'.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Physiology_of_dinosaurs"
+  ]
+ },
+ {
+  "path": "EVENTS[5].choices[1].e",
+  "old": "All'epoca i dinosauri erano ancora piccoli e marginali: la taglia gigante arrivò dopo.",
+  "new": "Nel Triassico i dinosauri non erano ancora dominanti, anche se alcuni sauropodomorfi superavano già le 7 tonnellate: i veri giganti arrivarono dopo.",
+  "severity": "wrong",
+  "why": "Nel tardo Triassico esistevano gia sauropodomorfi grandi (Plateosaurus fino a 10 m, Lessemsaurus oltre 7 t), quindi 'ancora piccoli' e falso; e vero che non erano dominanti.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lessemsaurus",
+   "https://en.wikipedia.org/wiki/Plateosaurus",
+   "https://en.wikipedia.org/wiki/Late_Triassic",
+   "https://en.wikipedia.org/wiki/Ingentia"
+  ]
+ },
+ {
+  "path": "ERAS[9].intro",
+  "old": "Dalle ceneri della più grande estinzione nascono i dinosauri, che domineranno per 165 milioni di anni. Nella loro ombra corrono i primi mammiferi, nei cieli volano pterosauri e i primi uccelli, e la Terra si riempie di fiori.",
+  "new": "Dalle ceneri della più grande estinzione nascono i dinosauri, che domineranno le terre emerse per oltre 130 milioni di anni. Nella loro ombra corrono i primi mammiferi, nei cieli volano pterosauri e i primi uccelli, e la Terra si riempie di fiori.",
+  "severity": "imprecise",
+  "why": "I dinosauri esistettero circa 165 milioni di anni (da ~233 Ma) ma dominarono le terre emerse solo dopo l'estinzione di fine Triassico (~201 Ma), cioe per circa 135 milioni di anni.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dinosaur"
+  ]
+ },
+ {
+  "path": "ERAS[9].gens[0][2]",
+  "old": "Colli lunghi, fino a 60 tonnellate.",
+  "new": "Colli lunghi, alcuni oltre 60 tonnellate.",
+  "severity": "imprecise",
+  "why": "I sauropodi piu grandi superavano le 60 t: Argentinosaurus e stimato circa 65-80 t, quindi 'fino a 60' sottostima.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentinosaurus"
+  ]
+ },
+ {
+  "path": "CODEX.gens.dinosauri-4.fact",
+  "old": "Oggi esistono circa 11.000 specie di uccelli, quasi il doppio dei mammiferi. Il colibrì ape di Cuba pesa meno di 2 grammi: è il dinosauro vivente più piccolo.",
+  "new": "Oggi esistono circa 11.000 specie di uccelli, quasi il doppio dei mammiferi. Il colibrì ape di Cuba pesa circa 2 grammi: è il dinosauro vivente più piccolo.",
+  "severity": "imprecise",
+  "why": "Il colibri ape maschio pesa circa 1,95 g ma la femmina circa 2,6 g, quindi 'meno di 2 grammi' non vale per la specie.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bee_hummingbird"
+  ]
+ },
+ {
+  "path": "CODEX.gens.terra-1.fact",
+  "old": "Lepidodendron non aveva un vero legno: il tronco era sostenuto soprattutto dalla corteccia, coperta di cicatrici a rombo che la fanno somigliare alla pelle di un rettile.",
+  "new": "Lepidodendron aveva pochissimo legno: il tronco era sostenuto soprattutto dalla corteccia, coperta di cicatrici a rombo che la fanno somigliare alla pelle di un rettile.",
+  "severity": "imprecise",
+  "why": "Lepidodendron aveva un po' di legno (xilema secondario), anche se scarso; il sostegno veniva soprattutto dalla corteccia.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lepidodendron"
+  ]
+ },
+ {
+  "path": "CODEX.gens.terra-0.info",
+  "old": "I primi tetrapodi tornavano all'acqua per deporre uova senza guscio, e le larve respiravano con le branchie. Polmoni, pelle umida e zampe permisero di sfruttare per primi la terraferma.",
+  "new": "I primi tetrapodi tornavano all'acqua per deporre uova senza guscio, e le larve respiravano con le branchie. Polmoni, pelle umida e zampe permisero ai primi vertebrati di sfruttare la terraferma.",
+  "severity": "imprecise",
+  "why": "I tetrapodi non furono i primi a sfruttare la terraferma: piante e artropodi (es. millepiedi come Pneumodesmus) li precedettero di decine di milioni di anni.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pneumodesmus"
+  ]
+ },
+ {
+  "path": "ERAS[11].fact",
+  "old": "I più antichi fossili di Homo sapiens (Jebel Irhoud, Marocco) hanno circa 300.000 anni. Nel nostro DNA, se non hai origini africane recenti, c'è circa il 2% di genoma di Neanderthal. Il controllo del fuoco, forse già 1 milione di anni fa, permise di cuocere il cibo e liberò energia per il cervello.",
+  "new": "I più antichi fossili di Homo sapiens (Jebel Irhoud, Marocco) hanno circa 300.000 anni. Nel nostro DNA, se non hai origini africane recenti, c'è circa il 2% di genoma di Neanderthal. Il controllo del fuoco, forse già 1 milione di anni fa, permise di cuocere il cibo e, secondo alcuni studiosi, liberò energia per il cervello.",
+  "severity": "overstated",
+  "why": "Che la cottura abbia liberato energia per la crescita del cervello e l'ipotesi della cottura di Wrangham, contestata da altri studiosi, non un fatto accertato.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cooking_hypothesis"
+  ]
+ },
+ {
+  "path": "CODEX.gens.mammiferi-3.info",
+  "old": "La proboscide è naso e labbro superiore fusi, mossa da decine di migliaia di fasci muscolari: serve a respirare, bere, annusare e afferrare. I proboscidati raggiunsero tutti i continenti tranne Australia e Antartide.",
+  "new": "La proboscide è naso e labbro superiore fusi, mossa da decine di migliaia di fasci muscolari, forse fino a 150.000: serve a respirare, bere, annusare e afferrare. I proboscidati raggiunsero tutti i continenti tranne Australia e Antartide.",
+  "severity": "imprecise",
+  "why": "Le stime recenti contano fino a circa 150.000 fasci muscolari nella proboscide, piu di 'decine di migliaia'.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elephant"
+  ]
+ },
+ {
+  "path": "CODEX.gens.terra-2.fact",
+  "old": "Nel Carbonifero l'ossigeno arrivò al 30-35% dell'aria, contro il 21% di oggi. Arthropleura, un millepiedi lungo fino a 2,6 metri, è il più grande artropode terrestre mai esistito.",
+  "new": "Nel Carbonifero l'ossigeno arrivò forse al 30-35% dell'aria, contro il 21% di oggi. Arthropleura, un millepiedi lungo fino a 2,6 metri, è il più grande artropode terrestre mai esistito.",
+  "severity": "overstated",
+  "why": "Il picco di ossigeno e una stima che varia tra i modelli (25-30% secondo alcune fonti, circa 35% secondo altre), va presentata come stima.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carboniferous",
+   "https://en.wikipedia.org/wiki/Geological_history_of_oxygen"
+  ]
+ },
+ {
+  "path": "ERAS[12].intro",
+  "old": "Finisce l'era glaciale. Nella Mezzaluna Fertile si seminano i primi cereali: nascono villaggi, città, scrittura, imperi. Poi la scienza, la macchina a vapore, l'elettricità e Internet. In 12.000 anni cambia tutto.",
+  "new": "Finisce l'ultima glaciazione. Nella Mezzaluna Fertile si seminano i primi cereali: nascono villaggi, città, scrittura, imperi. Poi la scienza, la macchina a vapore, l'elettricità e Internet. In 12.000 anni cambia tutto.",
+  "severity": "imprecise",
+  "why": "L'era glaciale quaternaria non è finita: l'Olocene è un interglaciale; finì l'ultimo periodo glaciale, circa 11.700 anni fa.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ice_age"
+  ]
+ },
+ {
+  "path": "ERAS[12].fact",
+  "old": "L'agricoltura nacque in modo indipendente in almeno 7 regioni del mondo. Göbekli Tepe, in Turchia, è un tempio costruito circa 11.600 anni fa da cacciatori-raccoglitori, prima dell'agricoltura. Dal 1800 a oggi la popolazione umana è passata da 1 a 8 miliardi.",
+  "new": "L'agricoltura nacque in modo indipendente in almeno 7 regioni del mondo. Göbekli Tepe, in Turchia, è un complesso monumentale, forse un luogo di culto, costruito a partire da circa 11.500 anni fa da cacciatori-raccoglitori, prima che l'agricoltura si diffondesse. Dal 1800 a oggi la popolazione umana è passata da 1 a 8 miliardi.",
+  "severity": "overstated",
+  "why": "La funzione di Göbekli Tepe è dibattuta (vi sono state trovate anche strutture domestiche) e le strutture più antiche risalgono al 9500-9000 a.C. circa.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+  ]
+ },
+ {
+  "path": "ERAS[13].sub",
+  "old": "Antropocene, scenario ipotetico",
+  "new": "Antropocene (informale), scenario ipotetico",
+  "severity": "imprecise",
+  "why": "Nel 2024 ICS e IUGS hanno respinto l'Antropocene come epoca geologica formale; il termine resta in uso solo informalmente, a differenza di 'Olocene'.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anthropocene"
+  ]
+ },
+ {
+  "path": "ERAS[13].fact",
+  "old": "Il progetto ITER in Francia punta a dimostrare la fusione nucleare controllata; nel 2022 il laboratorio NIF negli USA ha ottenuto per la prima volta più energia dalla reazione di quanta ne avessero depositata i laser. Un viaggio verso Marte dura circa 7 mesi, con finestre di lancio ogni 26 mesi.",
+  "new": "Il progetto ITER in Francia punta a dimostrare che la fusione controllata può produrre molta più energia di quella usata per scaldare il plasma (circa 10 volte tanto); nel 2022 il laboratorio NIF negli USA ha ottenuto per la prima volta più energia dalla reazione di quanta ne avessero depositata i laser. Un viaggio verso Marte dura circa 7 mesi, con finestre di lancio ogni 26 mesi.",
+  "severity": "imprecise",
+  "why": "Reazioni di fusione controllata sono già state ottenute (es. JET); l'obiettivo di ITER è un guadagno Q=10, circa 500 MW da 50 MW di riscaldamento.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/ITER"
+  ]
+ },
+ {
+  "path": "ERAS[14].intro",
+  "old": "Scenario speculativo: la vita, nata in una pozza calda, si diffonde tra le stelle. Sciami di Dyson catturano l'energia del Sole, sonde autoreplicanti esplorano la galassia e su nuovi mondi l'evoluzione ricomincia.",
+  "new": "Scenario speculativo: la vita, nata forse in una pozza calda, si diffonde tra le stelle. Sciami di Dyson catturano l'energia del Sole, sonde autoreplicanti esplorano la galassia e su nuovi mondi l'evoluzione ricomincia.",
+  "severity": "overstated",
+  "why": "Il luogo d'origine della vita è dibattuto: la 'pozza calda' di Darwin è un'ipotesi, accanto ad esempio alle sorgenti idrotermali.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abiogenesis"
+  ]
+ },
+ {
+  "path": "ERAS[14].fact",
+  "old": "La scala di Kardashev (1964) classifica le civiltà per l'energia che usano. Tipo I: quella di un pianeta, circa 10¹⁶ W; tipo II: quella di una stella, circa 10²⁶ W; tipo III: quella di una galassia. Oggi siamo intorno a 0,73. Una sonda a una frazione della velocità della luce potrebbe esplorare la Via Lattea in pochi milioni di anni.",
+  "new": "La scala di Kardashev (1964), nella versione rivista da Carl Sagan, classifica le civiltà per l'energia che usano. Tipo I: quella di un pianeta, circa 10¹⁶ W; tipo II: quella di una stella, circa 10²⁶ W; tipo III: quella di una galassia. Oggi siamo intorno a 0,73. Sonde autoreplicanti a una frazione della velocità della luce potrebbero esplorare la Via Lattea in pochi milioni di anni.",
+  "severity": "imprecise",
+  "why": "I valori 10^16 W e 10^26 W e il punteggio 0,73 vengono dalla formula di Sagan (Kardashev nel 1964 indicava circa 4×10^12 W per il tipo I); e l'esplorazione della galassia in tempi simili è stimata per sonde autoreplicanti, non per una sola sonda.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kardashev_scale",
+   "https://en.wikipedia.org/wiki/Self-replicating_spacecraft"
+  ]
+ },
+ {
+  "path": "CODEX.gens.civilta-1.info",
+  "old": "Nata per contare beni e tributi, la scrittura permise di conservare leggi, storie e conoscenze oltre la vita di chi le possedeva. Fu inventata in modo indipendente almeno tre o quattro volte.",
+  "new": "In Mesopotamia nacque per contare beni e tributi; la scrittura permise di conservare leggi, storie e conoscenze oltre la vita di chi le possedeva. Fu inventata in modo indipendente almeno tre o quattro volte.",
+  "severity": "imprecise",
+  "why": "L'origine contabile vale per il cuneiforme mesopotamico, non per tutte le invenzioni indipendenti (in Cina le prime scritte note sono su ossa oracolari).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_writing"
+  ]
+ },
+ {
+  "path": "CODEX.gens.civilta-2.fact",
+  "old": "Darwin pubblicò L'origine delle specie nel 1859 e le 1.250 copie della prima tiratura furono vendute ai librai il primo giorno. Alfred Russel Wallace era arrivato alla stessa idea per conto suo.",
+  "new": "Darwin pubblicò L'origine delle specie nel 1859: alla vendita ai librai, due giorni prima dell'uscita, le richieste superarono le 1.250 copie stampate. Alfred Russel Wallace era arrivato alla stessa idea per conto suo.",
+  "severity": "imprecise",
+  "why": "Delle 1.250 copie stampate solo circa 1.170 andarono in commercio; furono prenotate dai librai alla vendita del 22 novembre, prima della pubblicazione del 24, e il 'tutto esaurito il primo giorno' è una semplificazione.",
+  "sources": [
+   "https://darwin-online.org.uk/EditorialIntroductions/Freeman_OntheOriginofSpecies.html"
+  ]
+ },
+ {
+  "path": "CODEX.entities.organism.batterio.desc",
+  "old": "Cellula procariote a bastoncello con un flagello per nuotare. Si moltiplica per scissione: ogni figlio eredita il genoma del genitore con qualche piccola mutazione casuale.",
+  "new": "Cellula procariote a bastoncello con un flagello per nuotare. Si moltiplica per scissione: ogni figlio eredita il genoma del genitore, a volte con una piccola mutazione casuale.",
+  "severity": "imprecise",
+  "why": "Nei batteri le mutazioni sono rare (circa 0,003 per genoma per divisione secondo la regola di Drake): la maggior parte dei figli non ne ha nessuna.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mutation_rate"
+  ]
+ },
+ {
+  "path": "CODEX.traits.age.desc",
+  "old": "Il tempo trascorso dalla nascita. Anche con cibo abbondante ogni organismo invecchia e muore, lasciando spazio a nuove varianti: nel gioco vive al massimo tra 140 e 200 secondi.",
+  "new": "Il tempo trascorso dalla nascita. Anche con cibo abbondante quasi ogni organismo invecchia e muore, lasciando spazio a nuove varianti: nel gioco vive al massimo tra 140 e 200 secondi.",
+  "severity": "overstated",
+  "why": "Non tutti gli organismi mostrano invecchiamento: l'idra sembra non invecchiare (tema discusso), quindi 'ogni' va attenuato; la parte sul gioco e' corretta (sim.js:312).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hydra_(genus)",
+   "sim.js:312"
+  ]
+ },
+ {
+  "path": "CODEX.entities.organism.dino.desc",
+  "old": "Gli erbivori con il collo lungo ricordano i sauropodi. Mangiano felci, conifere e cicadee: l'erba esisteva già, ma divenne comune solo dopo la fine dei dinosauri.",
+  "new": "Gli erbivori con il collo lungo ricordano i sauropodi. Mangiano felci, conifere e cicadee: a fine Cretaceo l'erba esisteva già, ma divenne comune solo dopo la fine dei dinosauri.",
+  "severity": "imprecise",
+  "why": "L'erba e' attestata solo verso la fine del Cretaceo (fitoliti in coproliti di titanosauri), non per tutta l'era dei sauropodi; le praterie si diffusero nel Miocene-Pliocene.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grassland"
+  ]
+ },
+ {
+  "path": "CODEX.entities.food.terra.desc",
+  "old": "Foglie e piante che trasformano la luce in zuccheri. Gli erbivori riescono a digerire la cellulosa solo grazie ai microbi che vivono nel loro intestino.",
+  "new": "Foglie e piante che trasformano la luce in zuccheri. Quasi tutti gli erbivori riescono a digerire la cellulosa solo grazie ai microbi che vivono nel loro intestino.",
+  "severity": "overstated",
+  "why": "Alcuni animali erbivori (certe termiti, lumache) producono cellulasi proprie; la maggior parte invece dipende da microbi simbionti.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cellulase"
+  ]
+ },
+ {
+  "path": "CODEX.entities.food.ominide.desc",
+  "old": "Bacche, radici, semi e carne: la dieta dei cacciatori-raccoglitori era varia. Un cibo più ricco, soprattutto se cotto, sostenne la crescita del cervello umano.",
+  "new": "Bacche, radici, semi e carne: la dieta dei cacciatori-raccoglitori era varia. Secondo molti studiosi un cibo più ricco, soprattutto se cotto, sostenne la crescita del cervello umano.",
+  "severity": "overstated",
+  "why": "Il ruolo della cottura nella crescita del cervello (ipotesi di Wrangham) e' dibattuto: alcuni cervelli grandi precedono le prove certe di fuoco controllato.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cooking_hypothesis"
+  ]
+ },
+ {
+  "path": "CODEX.entities.settlement.villaggio.desc",
+  "old": "Da poche decine a qualche centinaio di persone che coltivano i campi attorno. Çatalhöyük, in Anatolia, riuniva già migliaia di abitanti circa 9.000 anni fa.",
+  "new": "Da poche decine a qualche centinaio di persone che coltivano i campi attorno. Çatalhöyük, in Anatolia, circa 9.000 anni fa contava forse da alcune centinaia a qualche migliaio di abitanti.",
+  "severity": "overstated",
+  "why": "Le stime per Çatalhöyük sono incerte: le prime indicavano 5.000-7.000 abitanti, studi recenti 600-800 in un anno medio della fase centrale.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk"
+  ]
+ },
+ {
+  "path": "CODEX.entities.settlement.citta.desc",
+  "old": "Migliaia di persone con mestieri diversi: artigiani, mercanti, scribi, sacerdoti. Uruk, in Mesopotamia, superava i 40.000 abitanti circa 5.000 anni fa.",
+  "new": "Migliaia di persone con mestieri diversi: artigiani, mercanti, scribi, sacerdoti. Uruk, in Mesopotamia, contava forse tra 25.000 e 50.000 abitanti circa 5.000 anni fa.",
+  "severity": "overstated",
+  "why": "Le stime per Uruk nel tardo periodo di Uruk vanno da 25.000 a 50.000 abitanti ('fino a 50.000'): 'superava i 40.000' presenta come certa la parte alta di una stima incerta.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Uruk_period",
+   "https://en.wikipedia.org/wiki/Uruk"
+  ]
+ },
+ {
+  "path": "CODEX.entities.settlement.metropoli.desc",
+  "old": "Milioni di persone collegate da strade, reti elettriche e dati. Dal 2007 più della metà dell'umanità vive in città.",
+  "new": "Milioni di persone collegate da strade, reti elettriche e dati. Secondo l'ONU dal 2007 più della metà dell'umanità vive in aree urbane; nelle città vere e proprie ne vive circa il 45%.",
+  "severity": "imprecise",
+  "why": "Il 2007 vale per le 'aree urbane' secondo le definizioni nazionali; con il metodo armonizzato del rapporto ONU 2025 le citta' ospitano il 45% della popolazione (le cittadine un altro 36%).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Urbanization",
+   "https://desapublications.un.org/un-desa-voice/feature/december-2025/latest-urbanization-data-reveal-worlds-most-populous-cities"
+  ]
+ },
+ {
+  "path": "CODEX.entities.ship.sistema.desc",
+  "old": "Viaggia tra i pianeti seguendo orbite di trasferimento e parte dai mondi già colonizzati. Circa il 90% della massa di un razzo al decollo è propellente.",
+  "new": "Nella realtà va tra i pianeti su orbite di trasferimento; nel gioco parte dai mondi già colonizzati. Di solito l'80-90% della massa di un razzo al decollo è propellente.",
+  "severity": "imprecise",
+  "why": "Nel gioco le navi volano in linea retta verso il bersaglio, non su orbite di trasferimento; la frazione di propellente dei razzi va tipicamente da 0,8 a 0,9 (Shuttle circa 0,80), non sempre circa il 90%.",
+  "sources": [
+   "sim.js:655",
+   "https://en.wikipedia.org/wiki/Propellant_mass_fraction"
+  ]
+ },
+ {
+  "path": "CODEX.entities.ship.galassia.desc",
+  "old": "Scenario ipotetico: una sonda che attraversa anni luce in decenni o secoli. Il progetto Breakthrough Starshot studia minuscole vele spinte da laser fino al 20% della velocità della luce.",
+  "new": "Scenario ipotetico: una sonda che attraversa anni luce in decenni o secoli. Il progetto Breakthrough Starshot, oggi sospeso, ha studiato minuscole vele spinte da laser fino al 20% della velocità della luce.",
+  "severity": "imprecise",
+  "why": "Secondo Scientific American (settembre 2025) Breakthrough Starshot e' sospeso a tempo indefinito, quindi non 'studia' piu' attivamente; obiettivo 15-20% di c confermato.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Breakthrough_Starshot"
+  ]
+ },
+ {
+  "path": "CODEX.entities.body.stella.desc",
+  "old": "Una delle centinaia di miliardi di stelle della Via Lattea. Molte hanno pianeti: se ne conoscono già oltre 5.000 attorno ad altre stelle.",
+  "new": "Una delle centinaia di miliardi di stelle della Via Lattea. Molte hanno pianeti: se ne conoscono già oltre 6.000 attorno ad altre stelle.",
+  "severity": "imprecise",
+  "why": "NASA: 6.000 esopianeti confermati a settembre 2025",
+  "sources": [
+   "https://www.jpl.nasa.gov/news/nasas-tally-of-planets-outside-our-solar-system-reaches-6000/"
+  ]
+ },
+ {
+  "path": "EVENTS[4].choices[0].t",
+  "old": "Animali piccoli, che scavano tane e mangiano di tutto",
+  "new": "Animali piccoli, che scavano tane e mangiano piante dure",
+  "severity": "wrong",
+  "why": "coerenza con la spiegazione: Lystrosaurus era erbivoro, non onnivoro",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lystrosaurus"
+  ]
+ },
+ {
+  "path": "ERAS[11].intro",
+  "old": "Fuoco, linguaggio, arte. Homo habilis scheggia le pietre, Homo erectus esce dall'Africa, Neanderthal sopravvive alle glaciazioni. Circa 300.000 anni fa compare Homo sapiens, che dipingerà le grotte e popolerà ogni continente.",
+  "new": "Fuoco, linguaggio, arte. Homo habilis scheggia le pietre, Homo erectus esce dall'Africa, Neanderthal sopravvive alle glaciazioni. Circa 300.000 anni fa compare Homo sapiens, che dipingerà le grotte e raggiungerà ogni continente.",
+  "severity": "imprecise",
+  "why": "l'Antartide non ha una popolazione permanente",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Demographics_of_Antarctica"
+  ]
+ }
+]
